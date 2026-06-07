@@ -31,14 +31,15 @@
 
 <h2>1. Data We Collect</h2>
 <p>
-    MediPloXY does not collect any personal data. The app does not have an account
-    system, does not connect to the internet, and does not transmit any information
-    to the developer or to any third party.
+    MediPloXY does not collect any personal data. The app has no account system and
+    does not transmit any information to the developer or to any analytics or
+    advertising service.
 </p>
 <p>
     The only data the app stores is the health information you choose to enter
-    yourself (body measurements, lab values, notes). This data is stored exclusively
-    on your device.
+    yourself (body measurements, lab values, notes). This data is stored on your
+    device. It leaves your device only if you explicitly enable the optional Dropbox
+    backup described in section 4.
 </p>
 
 <h2>2. Where Your Data is Stored</h2>
@@ -49,13 +50,13 @@
 <p>
     If you choose to set an encryption password, the app also writes an AES-256
     encrypted ZIP backup to the <code>Documents/MediPloXY</code> folder on your
-    device. This file is stored locally and is not uploaded anywhere.
+    device.
 </p>
 
 <h2>3. Data Sharing</h2>
 <p>
-    MediPloXY does not share your data with anyone. No data is sent to the developer,
-    to advertising networks, or to any third-party service.
+    MediPloXY does not share your data with the developer, advertising networks, or
+    analytics services. No data is sent anywhere automatically.
 </p>
 <p>
     When you use the Export function, a copy of your data is placed on your device
@@ -63,17 +64,31 @@
     is initiated entirely by you.
 </p>
 
-<h2>4. Internet Access</h2>
+<h2>4. Optional Dropbox Backup</h2>
 <p>
-    MediPloXY does not request internet permission and never opens a network
-    connection. All functionality works completely offline.
+    MediPloXY offers an optional Dropbox backup feature that is turned off by default.
+    You must explicitly link a Dropbox account and set an encryption password to use
+    it. When enabled, the app uploads at most one backup per day, and only when your
+    data has changed.
+</p>
+<p>
+    The backup is the same AES-256 encrypted ZIP used on your device. It is encrypted
+    with your password <em>before</em> upload, so its contents cannot be read by
+    Dropbox or anyone without the password. The app requests access only to its own
+    application folder in your Dropbox (<code>Apps/MediPloXY</code>) and cannot see
+    the rest of your Dropbox. Backups from the last 7 days are kept; older ones are
+    deleted automatically.
+</p>
+<p>
+    Your use of Dropbox is governed by Dropbox's own privacy policy. You can unlink
+    Dropbox at any time from within the app, which stops all uploads.
 </p>
 
 <h2>5. Permissions</h2>
 <p>
     MediPloXY does not request access to your location, contacts, camera, microphone,
-    or any device identifiers. The only storage access the app uses is to read or
-    write the files you explicitly select (for import/export).
+    or any device identifiers. It uses the internet permission solely for the optional
+    Dropbox backup; if you never enable Dropbox, the app makes no network connections.
 </p>
 
 <h2>6. Data Retention and Deletion</h2>
